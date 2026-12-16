@@ -25,6 +25,12 @@ DEV AAT project: exploring and visualising how cell nucleus measurements differ 
 
 Breast Cancer Wisconsin (Diagnostic), from the UCI Machine Learning Repository. The code expects `data/wdbc.csv` with a header row that includes `id`, `diagnosis`, `radius_mean`, `texture_mean`, `perimeter_mean`, `area_mean` and the other feature columns. The CSV is not included in this repository.
 
+## Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1LjPm8HT1PZyilITPcaqM9Cta39DxpvuA)
+
+Run the project online: [Open the notebook in Google Colab](https://colab.research.google.com/drive/1LjPm8HT1PZyilITPcaqM9Cta39DxpvuA). Upload `wdbc.csv` when asked.
+
 ## How to run
 
 ```bash
